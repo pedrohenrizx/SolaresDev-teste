@@ -1,0 +1,17 @@
+{
+  "name": "fluxoagil",
+  "version": "1.0.0",
+  "description": "Gestão Inteligente de Escalas e Plantões Hospitalares",
+  "main": "server.js",
+  "scripts": {
+    "prestart": "node database.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "date-fns": "^3.6.0",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  }
+}
